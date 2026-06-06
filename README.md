@@ -65,9 +65,9 @@ from saramin_crawler import SaraminCrawler
 crawler = SaraminCrawler()
 
 jobs = crawler.search_jobs(
-    keyword="데이터 분석",
-    salary_min="3000만원~",
-    company_types=["대기업", "중견기업"],
+    keyword="식품","식자재","영업"
+    salary_min="4000만원~",
+    company_types=["대기업"],
     job_types=["정규직"],
     work_days=["주5일"],
     exclude_keywords=["학교"]
