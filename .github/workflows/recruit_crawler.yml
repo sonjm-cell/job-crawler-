@@ -1,0 +1,23 @@
+name: Recruit Crawler
+
+on:
+  workflow_dispatch: # 수동 실행 버튼을 활성화하는 옵션
+
+jobs:
+  run-crawler:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-node: '3.10'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirments.txt
+
+      - name: Run script
+        run: python saramin_crawler.py
